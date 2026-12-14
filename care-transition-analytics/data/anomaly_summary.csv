@@ -1,0 +1,6 @@
+Indicator,Lower_Limit,Upper_Limit,Anomaly_Count,Anomaly_Percentage
+Children in CBP custody,-304.88,604.12,0,0.0
+Children in HHS Care,-5846.0,16324.0,0,0.0
+Children apprehended and placed in CBP custody*,-190.88,350.12,0,0.0
+Children transferred out of CBP custody,-263.88,477.12,0,0.0
+Children discharged from HHS Care,-351.12,637.88,0,0.0

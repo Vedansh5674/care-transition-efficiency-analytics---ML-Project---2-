@@ -111,3 +111,21 @@ This project is developed for educational and analytical purposes. Results are b
 B.Tech | Computer Science & Engineering
 
 - GitHub: [Vedansh5674](https://github.com/Vedansh5674)
+
+## Interactive Streamlit Dashboard
+
+The repository includes an interactive dashboard in `care-transition-analytics/`. It analyzes the aggregate CBP and HHS care-transition observations and provides date filters, trend charts, anomaly flags, correlation statistics, period comparisons, and report downloads.
+
+### Run locally
+
+```powershell
+cd care-transition-analytics
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Open the local URL printed by Streamlit, usually `http://localhost:8501`.
+
+The dashboard reads its five source tables from `care-transition-analytics/data/` and six correlation exports from `care-transition-analytics/outputs/`. `care_transition_outputs/` contains the project’s exported CSV results.
